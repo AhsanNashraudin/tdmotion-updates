@@ -1,0 +1,10 @@
+{
+  "version": "1.8.2",
+  "notes": "รุ่นเริ่มต้นของระบบอัปเดตเบา",
+  "zip": "tdmotion-app-1.8.2.zip",
+  "sha256": "ab51c7543dcf63fe8b6d89a7c1f8329a1971e3e1ddbadfd739437f30a3b9d082",
+  "sig": "E9E4N3Mr0PY7jg0iLaILiPWD4cFgJ6hUVnuSDwihnEwJHWQ8y9E/c+qfb2wG6VEng8g0k/ANuZMaaTj6qmqDCg==",
+  "date": "2026-12-23",
+  "minShell": "1.8.2",
+  "installer": "https://github.com/phipat032/tdmotion-updates/releases/latest"
+}
