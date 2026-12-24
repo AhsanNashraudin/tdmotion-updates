@@ -1,10 +1,10 @@
 {
-  "version": "1.8.2",
-  "notes": "รุ่นเริ่มต้นของระบบอัปเดตเบา",
-  "zip": "tdmotion-app-1.8.2.zip",
-  "sha256": "ab51c7543dcf63fe8b6d89a7c1f8329a1971e3e1ddbadfd739437f30a3b9d082",
-  "sig": "E9E4N3Mr0PY7jg0iLaILiPWD4cFgJ6hUVnuSDwihnEwJHWQ8y9E/c+qfb2wG6VEng8g0k/ANuZMaaTj6qmqDCg==",
-  "date": "2026-12-23",
+  "version": "1.8.5",
+  "notes": "ผู้ประกาศอยู่กับที่ (ตำแหน่ง/ขนาดเดียวทุกฉาก ไม่โยก ไม่ซูมตามกล้อง อยู่ชั้นบนสุด เลือกมุม/ขนาด/ครึ่งตัวได้) · ตัดบรรทัดไม่ขึ้นต้นด้วยจุด เช่น กทม.",
+  "zip": "tdmotion-app-1.8.5.zip",
+  "sha256": "7a4366330fe63c70090bc51d1a21093fa92e876225a079a5ece58a136448aaf5",
+  "sig": "vyieNh1RoSO+zWwRJVOwv/8E9cxzQf5qLOA7Rj1oJxT6ej5mYkqlDOA9zk8K2PXtGMfoqo2Qgxtk82iN3IInAw==",
+  "date": "2026-12-24",
   "minShell": "1.8.2",
   "installer": "https://github.com/phipat032/tdmotion-updates/releases/latest"
 }
