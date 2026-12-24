@@ -1,9 +1,9 @@
 {
-  "version": "1.8.5",
-  "notes": "ผู้ประกาศอยู่กับที่ (ตำแหน่ง/ขนาดเดียวทุกฉาก ไม่โยก ไม่ซูมตามกล้อง อยู่ชั้นบนสุด เลือกมุม/ขนาด/ครึ่งตัวได้) · ตัดบรรทัดไม่ขึ้นต้นด้วยจุด เช่น กทม.",
-  "zip": "tdmotion-app-1.8.5.zip",
-  "sha256": "7a4366330fe63c70090bc51d1a21093fa92e876225a079a5ece58a136448aaf5",
-  "sig": "vyieNh1RoSO+zWwRJVOwv/8E9cxzQf5qLOA7Rj1oJxT6ej5mYkqlDOA9zk8K2PXtGMfoqo2Qgxtk82iN3IInAw==",
+  "version": "1.8.6",
+  "notes": "สไตล์ใหม่ แผนที่ยุทธการ: แผนที่ดาวเทียม หน่วยรบ 3 มิติ เส้นพรมแดน ลูกศร ระเบิด ควัน และซับตามเสียง",
+  "zip": "tdmotion-app-1.8.6.zip",
+  "sha256": "1b2dbd91224c7597cf2c6bb1f723c626d63b0117eca878b753feeb198044ea5e",
+  "sig": "7LhCwKrIL2n/cKtYH5+lJZZYiRIMnwdndKzFPUteaGZNb0rxWH5eAJ98ACIoEyQ+Mxj9nuxMcUaZ38t5MwzgDA==",
   "date": "2026-12-24",
   "minShell": "1.8.2",
   "installer": "https://github.com/phipat032/tdmotion-updates/releases/latest"
