@@ -1,9 +1,9 @@
 {
-  "version": "1.8.6",
-  "notes": "สไตล์ใหม่ แผนที่ยุทธการ: แผนที่ดาวเทียม หน่วยรบ 3 มิติ เส้นพรมแดน ลูกศร ระเบิด ควัน และซับตามเสียง",
-  "zip": "tdmotion-app-1.8.6.zip",
-  "sha256": "1b2dbd91224c7597cf2c6bb1f723c626d63b0117eca878b753feeb198044ea5e",
-  "sig": "7LhCwKrIL2n/cKtYH5+lJZZYiRIMnwdndKzFPUteaGZNb0rxWH5eAJ98ACIoEyQ+Mxj9nuxMcUaZ38t5MwzgDA==",
+  "version": "1.8.7",
+  "notes": "เสียงเอฟเฟกต์และเสียงบรรยากาศอัตโนมัติทุกสไตล์ ปรับความดังแยกกันได้",
+  "zip": "tdmotion-app-1.8.7.zip",
+  "sha256": "246d27346f0a0cf76fa12b1d87453c3a9baf8e692e21ef068960fd173c6ac2a0",
+  "sig": "xR/D7oH+lbmYlsUB++u93nTVnkKLQEQFyAA5CkxZuXRTOlRCxqtj6P6WvZtCJWP1wPDMXN4WlPbFljuxstk5BA==",
   "date": "2026-12-24",
   "minShell": "1.8.2",
   "installer": "https://github.com/phipat032/tdmotion-updates/releases/latest"
